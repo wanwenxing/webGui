@@ -14,3 +14,12 @@ token 申请
 [cesium token 申请](https://cesium.com/ion/tokens/)
 
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwMTFmNjNlMi0zMGRkLTQwZTItODBlNy02ODczNTM3YzIwZDEiLCJpZCI6Mzc1MTQwLCJpYXQiOjE3Njc2MTk4ODR9.ZPvay3fUdHTLZVmUxJO1tONXc3SEEIS5Xsl4hpfPmTg
+
+
+cesuim参考
+实战实例
+https://sandcastle.cesium.com/?id=3d-tiles-gaussian-splatting
+查询API
+[cesium API](https://cesium.com/docs/cesiumjs-ref-doc/)
+中文文档
+https://cesium.xin/wordpress/archives/58.html
